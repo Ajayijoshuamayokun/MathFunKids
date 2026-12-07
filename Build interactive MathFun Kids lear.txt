@@ -1,0 +1,3 @@
+Build interactive MathFun Kids learning app
+
+Add an Expo and React Native app with child profiles, age-based math games, progress tracking, rewards, achievements, and parent controls. Include animated screens, sound and speech feedback, and setup documentation.
